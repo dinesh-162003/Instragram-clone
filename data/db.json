@@ -1,0 +1,147 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": "john_doe",
+      "profileImage": "https://randomuser.me/api/portraits/men/11.jpg",
+      "image": "https://picsum.photos/600/400?random=1",
+      "caption": "Exploring the mountains 🏔️",
+      "likes": 152,
+      "comments": [
+        {
+          "user": "emma_w",
+          "text": "Wow, this looks amazing!"
+        },
+        {
+          "user": "alex99",
+          "text": "Where is this?"
+        }
+      ],
+      "createdAt": "2025-10-01T10:15:00Z"
+    },
+    {
+      "id": "2",
+      "user": "emma_w",
+      "profileImage": "https://randomuser.me/api/portraits/women/45.jpg",
+      "image": "https://picsum.photos/600/400?random=2",
+      "caption": "Coffee first ☕",
+      "likes": 89,
+      "comments": [
+        {
+          "user": "john_doe",
+          "text": "Looks delicious 😋"
+        }
+      ],
+      "createdAt": "2025-10-02T08:30:00Z"
+    },
+    {
+      "id": "3",
+      "user": "alex99",
+      "profileImage": "https://randomuser.me/api/portraits/men/32.jpg",
+      "image": "https://picsum.photos/600/400?random=3",
+      "caption": "Beach vibes 🌊🌴",
+      "likes": 204,
+      "comments": [
+        {
+          "user": "sophia_l",
+          "text": "I wanna be there 😍"
+        },
+        {
+          "user": "mike22",
+          "text": "Nice click!"
+        }
+      ],
+      "createdAt": "2025-10-03T16:45:00Z"
+    },
+    {
+      "id": "4",
+      "user": "sophia_l",
+      "profileImage": "https://randomuser.me/api/portraits/women/68.jpg",
+      "image": "https://picsum.photos/600/400?random=4",
+      "caption": "My new art piece 🎨✨",
+      "likes": 300,
+      "comments": [
+        {
+          "user": "emma_w",
+          "text": "You’re so talented!"
+        },
+        {
+          "user": "john_doe",
+          "text": "Love this ❤️"
+        }
+      ],
+      "createdAt": "2025-10-04T11:10:00Z"
+    },
+    {
+      "id": "5",
+      "user": "mike22",
+      "profileImage": "https://randomuser.me/api/portraits/men/75.jpg",
+      "image": "https://picsum.photos/600/400?random=5",
+      "caption": "Late night coding session 💻☕",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alex99",
+          "text": "Keep grinding bro!"
+        },
+        {
+          "user": "sophia_l",
+          "text": "Relatable 😂"
+        }
+      ],
+      "createdAt": "2025-10-04T23:15:00Z"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "user": "john_doeerrr",
+    "profileImage": "https://randomuser.me/api/portraits/men/11.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "1",
+      "user": "john_doe",
+      "profileImage": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    {
+      "id": "2",
+      "user": "emma_w",
+      "profileImage": "https://randomuser.me/api/portraits/women/45.jpg"
+    },
+    {
+      "id": "3",
+      "user": "alex99",
+      "profileImage": "https://randomuser.me/api/portraits/men/32.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": "john_doe",
+      "profileImage": "https://randomuser.me/api/portraits/men/11.jpg",
+      "image": "https://picsum.photos/600/400?random=1"
+    },
+    {
+      "id": "2",
+      "user": "emma_w",
+      "profileImage": "https://randomuser.me/api/portraits/women/45.jpg",
+      "image": "https://picsum.photos/600/400?random=2"
+    },
+    {
+      "id": "3",
+      "user": "alex99",
+      "profileImage": "https://randomuser.me/api/portraits/men/32.jpg",
+      "image": "https://picsum.photos/600/400?random=3"
+    }
+  ],
+  "followers": [
+    {
+      "id": "1",
+      "user": "john_doe"
+    },
+    {
+      "id": "2",
+      "user": "emma_w"
+    }
+  ]
+}
